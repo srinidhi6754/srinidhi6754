@@ -5,11 +5,12 @@
 I build practical, user-focused applications at the intersection of software engineering and artificial intelligence.
 
 ## About Me
+🎯 Focusing on Python, AI Engineering, LLMs, RAG, AI Agents, FastAPI, and Backend Development.
 
-- Based in Hyderabad, India
-- Interested in AI, full-stack development, cloud systems, and cybersecurity
-- Experienced with React, TypeScript, JavaScript, Python, and FastAPI
-- Focused on building reliable tools that solve real-world problems
+🌱 Continuously learning new technologies, exploring innovative ideas, building real-world projects, and growing through hands-on experience.
+
+💡 Interested in AI,python Open Source.
+
 
 ## Featured Projects
 
@@ -26,11 +27,6 @@ I build practical, user-focused applications at the intersection of software eng
 ### Star Hand Tracker
 [Star Hand Tracker](https://github.com/srinidhi6754/-star-hand-tracker) is an interactive browser-based hand tracking experiment built with modern web technologies.
 
-**Technology:** React, JavaScript, CSS
-
-## Technology
-
-`Python` `JavaScript` `TypeScript` `React` `FastAPI` `PostgreSQL` `AWS` `AI/ML`
 
 ## Connect
 
